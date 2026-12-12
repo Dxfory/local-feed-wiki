@@ -1,8 +1,8 @@
-# second-brain
+# Local Feed Wiki
 
-A local reader for public feeds. It keeps the original bytes, then regenerates a small wiki you can open in a browser. Nothing here is a hosted account, a chat log, or a trading signal.
+When two reports disagree, open the original sentences side by side. This local reader archives public RSS, podcast RSS and YouTube Atom feeds, then rebuilds a browsable digest from the saved originals.
 
-You point it at RSS, podcast RSS, and YouTube channel Atom feeds. Each run files what it has not filed yet, sorts new items into read / skim / skip, and writes a static digest. When two sources disagree on the same claim, the minority page shows the sentences side by side. That page compares wording already in your library. It is not a market conclusion, a position, or a target price.
+Try the synthetic example first. With your own feeds, each run files new items, sorts them into read / skim / skip and publishes a comparison page for shared topics.
 
 The method note behind the three layers is [Andrej Karpathy's llm-wiki gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). This project keeps the idea and none of the text: `raw/` is evidence that is not overwritten, `wiki/` is a view that can be generated again, and the schema is how updates are allowed to happen.
 
